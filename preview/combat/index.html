@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Эффекты попадания</title>
+<style>
+  :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #111822; color: #edf3f8; }
+  body { max-width: 1040px; padding: 24px; margin: auto; }
+  h1 { font-size: 1.8rem; margin: 0 0 18px; }
+  h2 { font-size: 1rem; margin: 0 0 12px; }
+  .layout { display: grid; grid-template-columns: minmax(0, 1fr) 245px; gap: 18px; }
+  .scene { min-width: 0; }
+  canvas { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; background: #192839; }
+  aside { background: #1b2634; padding: 18px; border-radius: 10px; }
+  fieldset { border: 0; padding: 0; margin: 0 0 24px; }
+  legend { font-weight: 650; margin-bottom: 10px; }
+  label { display: flex; align-items: center; gap: 8px; margin: 0 0 8px; }
+  label:last-child { margin-bottom: 0; }
+  input { accent-color: #77e1c5; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  button { font: inherit; background: #233447; color: inherit; border: 1px solid #415771; border-radius: 6px; padding: 8px 13px; }
+  button:first-child { background: #77e1c5; border-color: #77e1c5; color: #122920; font-weight: 650; }
+  button:focus-visible, input:focus-visible { outline: 2px solid #fbc990; outline-offset: 2px; }
+  ol { margin: 0; padding-left: 22px; color: #b9c7d7; font-size: .875rem; }
+  li { margin-bottom: 5px; }
+  #status { min-height: 1.4em; color: #b9c7d7; font-size: .875rem; }
+  [hidden] { display: none; }
+  @media (max-width: 680px) { body { padding: 16px; } .layout { grid-template-columns: 1fr; } }
+</style>
+<script defer src="effects.js"></script>
+<script defer src="preview.js"></script>
+</head>
+<body>
+<h1>Эффекты попадания</h1>
+<div class="layout">
+  <section class="scene" aria-label="Тестовая мишень">
+    <canvas id="scene" width="960" height="540" aria-label="Мишень и визуальные эффекты попадания"></canvas>
+    <div class="actions">
+      <button id="normal">Попадание</button>
+      <button id="critical">В голову</button>
+      <button id="reset">Сбросить</button>
+    </div>
+    <p id="status" role="status">Выберите тип попадания, чтобы запустить эффект.</p>
+  </section>
+  <aside>
+    <fieldset>
+      <legend>Эффекты</legend>
+      <label><input type="checkbox" id="damage" checked> Число урона</label>
+      <label><input type="checkbox" id="marker" checked> Хитмаркер</label>
+      <label><input type="checkbox" id="sound"> Хитсаунд</label>
+      <label><input type="checkbox" id="tracer" checked> Трассер</label>
+      <label><input type="checkbox" id="ghost" checked> Силуэт в точке попадания</label>
+      <label><input type="checkbox" id="particles" checked> Частицы</label>
+      <label><input type="checkbox" id="show-log" checked> Журнал попаданий</label>
+    </fieldset>
+    <section id="history">
+      <h2>Журнал попаданий</h2>
+      <ol id="log"></ol>
+    </section>
+  </aside>
+</div>
+</body>
+</html>

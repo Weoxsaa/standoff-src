@@ -1,0 +1,1312 @@
+catalog_group	catalog_name_ocr	stattrak	status	definition_id
+G22	Стандартный	0	default	
+G22	Relic	0	matched	41101
+G22	Nest	0	matched	11002
+G22	Frozen	0	unmatched	
+G22	Impulse	0	matched	240207
+G22	Twilight	0	matched	240316
+P350	Стандартный	0	default	
+P350	Forest Spirit	0	matched	13003
+P350	Impact	0	matched	240209
+P350	Forest Spirit	1	matched	1013003
+P350	Impact	1	matched	1240209
+P350	Radiation	0	unmatched	
+P350	Blizzard	0	matched	91300
+P350	Tag King	0	matched	170018
+P350	Festal Wrap	0	matched	240054
+P350	Gearshift	0	matched	240120
+P350	Emberbird	0	matched	240312
+P350	Radiation	1	unmatched	
+P350	Blizzard	1	matched	1091300
+P350	Tag King	1	matched	1170018
+P350	Festal Wrap	1	matched	1240054
+P350	Gearshift	1	matched	1240120
+P350	Emberbird	1	matched	1240312
+P350	Neon	0	unmatched	
+P350	4 Years	0	matched	101300
+P350	Raider	0	matched	190005
+P350	Ooze	0	matched	240191
+P350	Lab Prototype	0	matched	240338
+P350	Neon	1	unmatched	
+P350	Raider	1	matched	1190005
+P350	Ooze	1	matched	1240191
+P350	Lab Prototype	1	matched	1240338
+P350	Rally	0	matched	13004
+P350	Autumn	0	matched	81300
+P350	Oni	0	matched	121300
+P350	Sandspirit	0	matched	240020
+P350	Ink Spree	0	matched	240166
+P350	Silver Wing	0	matched	240237
+P350	Rally	1	matched	1013004
+P350	Autumn	1	matched	1081300
+P350	Oni	1	matched	1121300
+P350	Sandspirit	1	matched	1240020
+P350	Ink Spree	1	matched	1240166
+P350	Silver Wing	1	matched	1240237
+P350	Skull	0	matched	13005
+P350	Nano	0	matched	81323
+P350	Rhino	0	matched	220007
+P350	Savannah	0	matched	13002
+P350	Vitrum	0	matched	240084
+Desert Eagle	Стандартный	0	default	
+Desert Eagle	Aureate	0	matched	240028
+Desert Eagle	Yakuza	0	unmatched	
+Desert Eagle	Venator	0	matched	220020
+Desert Eagle	Fusion Core	0	matched	240081
+Desert Eagle	Vermilion	0	matched	240163
+Desert Eagle	Jade Stone	0	matched	240329
+Desert Eagle	Yakuza	1	unmatched	
+Desert Eagle	Venator	1	matched	1220020
+Desert Eagle	auos aper	1	unmatched	
+Desert Eagle	Razorwire	0	matched	240335
+Desert Eagle	Orochi	1	matched	1121500
+Desert Eagle	Eclipse	1	matched	1240194
+Desert Eagle	Blossom	1	matched	1240249
+Desert Eagle	Razorwire	1	matched	1240335
+Desert Eagle	Dragon Glass	0	matched	15006
+Desert Eagle	Piranha	0	matched	170003
+Desert Eagle	Dust Devil	0	matched	240024
+Desert Eagle	Gambit	0	matched	240214
+Desert Eagle	Dragon Glass	1	matched	1015006
+Desert Eagle	Piranha	1	matched	1170003
+Desert Eagle	Dust Devil	1	matched	1240024
+Desert Eagle	Gambit	1	matched	1240214
+Desert Eagle	Morgan	0	unmatched	
+Desert Eagle	Predator	0	matched	15003
+Desert Eagle	Red Dragon	0	matched	15004
+Desert Eagle	Аcе	0	unmatched	
+Desert Eagle	Infection	0	matched	190002
+Desert Eagle	Hunter	0	matched	210001
+Desert Eagle	Violet Flame	0	matched	240092
+Desert Eagle	Wildflower	0	matched	240283
+Desert Eagle	Predator	1	matched	1015003
+Desert Eagle	Red Dragon	1	matched	1015004
+Desert Eagle	Аcе	1	unmatched	
+Desert Eagle	Infection	1	matched	1190002
+Desert Eagle	Violet Flame	1	matched	1240092
+Desert Eagle	Wildflower	1	matched	1240283
+Desert Eagle	Blood	0	matched	15002
+Desert Eagle	Winner	0	matched	15005
+Desert Eagle	Thunder	0	matched	15007
+Desert Eagle	Glory	0	matched	170004
+TEC-9	Стандартный	0	default	
+TEC-9	Glitch	0	matched	240001
+TEC-9	Glitch	1	matched	1240001
+TEC-9	Fable	0	matched	41605
+TEC-9	Necromancer	0	unmatched	
+TEC-9	Disguise	0	matched	240098
+TEC-9	Blossom	0	matched	240235
+TEC-9	Fable	1	matched	1041605
+TEC-9	Necromancer	1	unmatched	
+TEC-9	Disguise	1	matched	1240098
+TEC-9	Blossom	1	matched	1240235
+TEC-9	Splinter Storm	0	unmatched	
+TEC-9	Restless	0	matched	141600
+TEC-9	Stickerbomb	0	matched	161600
+TEC-9	Tie Dye	0	matched	220013
+TEC-9	Gangster	0	matched	240123
+TEC-9	Night Slayer	0	matched	240147
+TEC-9	Gift Wrap	0	matched	240287
+TEC-9	Neo Core	0	matched	240379
+TEC-9	Restless	1	matched	1141600
+TEC-9	Tie Dye	1	matched	1220013
+TEC-9	Gangster	1	matched	1240123
+TEC-9	Night Slayer	1	matched	1240147
+TEC-9	Gift Wrap	1	matched	1240287
+TEC-9	Neo Core	1	matched	1240379
+TEC-9	Reactor	0	matched	71607
+TEC-9	Tropic	0	matched	121600
+TEC-9	Royal Frost	0	unmatched	
+TEC-9	Needle	0	matched	170019
+TEC-9	Splash	0	matched	180015
+TEC-9	Verglas	0	matched	240046
+TEC-9	Iris	0	matched	240222
+TEC-9	Reactor	1	matched	1071607
+TEC-9	Tropic	1	matched	1121600
+TEC-9	Royal Frost	1	unmatched	
+TEC-9	Needle	1	matched	1170019
+TEC-9	Splash	1	matched	1180015
+TEC-9	Verglas	1	matched	1240046
+TEC-9	Iris	1	matched	1240222
+TEC-9	Aurora	0	matched	41601
+TEC-9	Ultimatum	0	matched	240183
+TEC-9	Dalmatian	0	unmatched	
+TEC-9	Smoldering Coal	0	matched	240298
+F/S	Стандартный	0	default	
+F/S	Venom	0	matched	41701
+F/S	Poison	0	matched	71701
+F/S	Venom	1	matched	1041701
+F/S	Poison	1	matched	1071701
+F/S	Rush	0	matched	81700
+F/S	Octopus	0	matched	180013
+F/S	Hellspawn	0	matched	240041
+F/S	Vines	0	matched	240221
+F/S	Dragon	0	matched	240421
+F/S	Rush	1	matched	1081700
+F/S	Octopus	1	matched	1180013
+F/S	Hellspawn	1	matched	1240041
+F/S	Vines	1	matched	1240221
+F/S	Dragon	1	matched	1240421
+F/S	Wraith	0	unmatched	
+F/S	Demonic Fog	0	matched	141700
+F/S	Ophidian	0	matched	230002
+F/S	Toxic	0	matched	240075
+F/S	Pink Shot	0	matched	240148
+F/S	Wraith	1	unmatched	
+F/S	Demonic Fog	1	matched	1141700
+F/S	Ophidian	1	matched	1230002
+F/S	Toxic	1	matched	1240075
+F/S	Pink Shot	1	matched	1240148
+F/S	S1 F/S®Burning Mist	0	unmatched	
+F/S	"S1 F/S ""Burning Mist®"	1	unmatched	
+F/S	S2 F/S®Burning Misti	0	unmatched	
+F/S	"S2 F/S ""Burning Mist*"	1	unmatched	
+F/S	"S3 F/S ""Burning Mist"""	0	unmatched	
+F/S	S3 F/S ®Burning Mist®	1	unmatched	
+F/S	Tactical	0	matched	41703
+F/S	Camo Storm	0	unmatched	
+F/S	Zone	0	matched	71702
+F/S	Enforcer	0	matched	131700
+F/S	Royal Frost	0	unmatched	
+F/S	Polymer	0	matched	240116
+F/S	Flashing Flame	0	matched	240305
+F/S	Tactical	1	matched	1041703
+F/S	Zone	1	matched	1071702
+F/S	Enforcer	1	matched	1131700
+F/S	Royal Frost	1	unmatched	
+F/S	Polymer	1	matched	1240116
+F/S	Flashing Flame	1	matched	1240305
+F/S	Corrosion	0	matched	240090
+F/S	Zap	0	matched	170007
+F/S	Aquamarine	0	matched	240181
+Berettas	Стандартный	0	default	
+Berettas	Royal Rose	0	matched	230012
+Berettas	Contender	0	matched	240388
+Berettas	Royal Rose	1	matched	1230012
+Berettas	Contender	1	matched	1240388
+Berettas	Damascus	0	matched	220016
+Berettas	Blazing Maw	0	matched	230011
+Berettas	Marco	0	matched	240355
+Berettas	Damascus	1	matched	1220016
+Berettas	оехан	0	unmatched	
+Berettas	preus soun	0	unmatched	
+Berettas	обехан	1	unmatched	
+Berettas	Lumos Shard	1	matched	1240049
+Berettas	Opener of Ways	1	matched	1240399
+Berettas	Soul Devourer	0	matched	220015
+Berettas	Hybrid	0	matched	240037
+Berettas	Construction Sector	0	matched	240117
+Berettas	Cascade	0	matched	240240
+Berettas	Arctic Camo	0	matched	240284
+Berettas	Soul Devourer	1	matched	1220015
+Berettas	Hybrid	1	matched	1240037
+Berettas	Construction Sector	1	matched	1240117
+Berettas	Cascade	1	matched	1240240
+Berettas	Arctic Camo	1	matched	1240284
+Berettas	Verdict	0	matched	240184
+Berettas	Artifacts	0	matched	240086
+UMP45	Стандартный	0	default	
+UMP45	Beast	0	matched	32005
+UMP45	Beast	1	matched	1032005
+UMP45	Winged	0	matched	32004
+UMP45	Luminous	0	matched	200002
+UMP45	Deep Cover	0	matched	240334
+UMP45	Emberbird	0	matched	240413
+UMP45	Winged	1	matched	1032004
+UMP45	Luminous	1	matched	1200002
+UMP45	Deep Cover	1	matched	1240334
+UMP45	Emberbird	1	matched	1240413
+UMP45	Cyberpunk	0	matched	32001
+UMP45	Cerberus	0	matched	43202
+UMP45	Gas	0	matched	73208
+UMP45	White Carbon	0	matched	73209
+UMP45	Spirit	0	matched	83201
+UMP45	Warchief	0	matched	230009
+UMP45	Industrial	0	matched	240076
+UMP45	Smelter	0	matched	240220
+UMP45	Combat Gear	0	matched	240380
+UMP45	Cyberpunk	1	matched	1032001
+UMP45	Cerberus	1	matched	1043202
+UMP45	Gas	1	matched	1073208
+UMP45	White Carbon	1	matched	1073209
+UMP45	Spirit	1	matched	1083201
+UMP45	Warchief	1	matched	1230009
+UMP45	Industrial	1	matched	1240076
+UMP45	Smelter	1	matched	1240220
+UMP45	Combat Gear	1	matched	1240380
+UMP45	Shark	0	matched	32003
+UMP45	Geometric	0	matched	83200
+UMP45	4 Years	0	matched	103200
+UMP45	Arid	0	matched	240018
+UMP45	Heatwave	0	matched	240167
+UMP45	Leviathan	0	matched	240264
+UMP45	Professional	0	matched	240357
+UMP45	Shark	1	matched	1032003
+UMP45	Geometric	1	matched	1083200
+UMP45	Arid	1	matched	1240018
+UMP45	Heatwave	1	matched	1240167
+UMP45	Leviathan	1	matched	1240264
+UMP45	Professional	1	matched	1240357
+UMP45	Pixel V2	0	matched	43201
+UMP45	Peaceful Dream	0	matched	123200
+UMP45	VHS	0	matched	240087
+UMP45	Pixel	0	matched	32002
+UMP45	Iron	0	matched	32006
+Akimbo Uzi	Стандартный	0	default	
+Akimbo Uzi	Overdrive Red	0	matched	240196
+Akimbo Uzi	Ravage	0	matched	240217
+Akimbo Uzi	Fire Horse	0	matched	240289
+Akimbo Uzi	Overdrive Red	1	matched	1240196
+Akimbo Uzi	Ravage	1	matched	1240217
+Akimbo Uzi	Fire Horse	1	matched	1240289
+Akimbo Uzi	Toco	0	matched	240175
+Akimbo Uzi	Yokai	0	matched	240234
+Akimbo Uzi	Apophis	0	matched	240396
+Akimbo Uzi	Toco	1	matched	1240175
+Akimbo Uzi	Yokai	1	matched	1240234
+Akimbo Uzi	Apophis	1	matched	1240396
+Akimbo Uzi	Spray	0	matched	240172
+Akimbo Uzi	Howling Ghost	0	matched	240255
+Akimbo Uzi	Zenith	0	matched	240311
+Akimbo Uzi	Spray	1	matched	1240172
+Akimbo Uzi	Howling Ghost	1	matched	1240255
+Akimbo Uzi	Zenith	1	matched	1240311
+Akimbo Uzi	Skull	0	matched	240187
+Akimbo Uzi	Streak	0	matched	240202
+Akimbo Uzi	No Escape	0	matched	240343
+Akimbo Uzi	Hideous Laughter	0	matched	240417
+Akimbo Uzi	Skull	1	matched	1240187
+Akimbo Uzi	Streak	1	matched	1240202
+Akimbo Uzi	No Escape	1	matched	1240343
+Akimbo Uzi	Hideous Laughter	1	matched	1240417
+Akimbo Uzi	Desert Camo	0	matched	240367
+MP7	Стандартный	0	default	
+MP7	Blizzard	0	matched	93400
+MP7	R1NA	0	matched	240232
+MP7	Contender	0	matched	240386
+MP7	Blizzard	1	matched	1093400
+MP7	R1NA	1	matched	1240232
+MP7	Contender	1	matched	1240386
+MP7	Arcade	0	matched	34002
+MP7	2 Years Red	0	matched	34004
+MP7	Lich	0	matched	43402
+MP7	Graffiti	0	unmatched	
+MP7	Stickerbomb	0	matched	163400
+MP7	Fright	0	matched	240099
+MP7	Future Tech	0	matched	240372
+MP7	Arcade	1	matched	1034002
+MP7	Lich	1	matched	1043402
+MP7	Graffiti	1	unmatched	
+MP7	Fright	1	matched	1240099
+MP7	Future Tech	1	matched	1240372
+MP7	Offroad	0	matched	34001
+MP7	2 Years	0	matched	34003
+MP7	Revival	0	matched	83400
+MP7	Palace	0	unmatched	
+MP7	Space Blaster	0	matched	200004
+MP7	Festal Wrap	0	matched	240052
+MP7	Offroad	1	matched	1034001
+MP7	Revival	1	matched	1083400
+MP7	Palace	1	unmatched	
+MP7	Space Blaster	1	matched	1200004
+MP7	Festal Wrap	1	matched	1240052
+MP7	Winter Sport	0	unmatched	
+MP7	Banana	0	unmatched	
+MP7	Ridge	0	matched	240016
+MP7	Rebellion	0	matched	240119
+MP7	Magma Trail	0	matched	240307
+MP7	Winter Sport	1	unmatched	
+MP7	Banana	1	unmatched	
+MP7	Ridge	1	matched	1240016
+MP7	Rebellion	1	matched	1240119
+MP7	Magma Trail	1	matched	1240307
+MP7	Dawn	0	matched	170016
+MP7	Frequency	0	matched	240364
+MP7	Thorn	0	matched	43401
+MP7	Precision	0	unmatched	
+P90	Стандартный	0	default	
+P90	Samurai	0	matched	83512
+P90	Nebula	0	matched	240015
+P90	Hologram	0	matched	240291
+P90	Burning King	0	matched	240376
+P90	Samurai	1	matched	1083512
+P90	Hologram	1	matched	1240291
+P90	Burning King	1	matched	1240376
+P90	R.O.N.I.N. mk9	0	matched	133500
+P90	Oops	0	matched	170017
+P90	Dragon Flame	0	matched	230007
+P90	Revenant	0	matched	240042
+P90	Fusion Core	0	matched	240079
+P90	Noir	0	matched	240192
+P90	R.O.N.I.N. mk9	1	matched	1133500
+P90	Oops	1	matched	1170017
+P90	Dragon Flame	1	matched	1230007
+P90	Revenant	1	matched	1240042
+P90	Fusion Core	1	matched	1240079
+P90	Noir	1	matched	1240192
+P90	Ghoul	0	matched	35002
+P90	Iron Will	0	matched	93500
+P90	Z-50 F.U.J.I.N.	0	matched	133501
+P90	Clash	0	matched	220017
+P90	Z-50 F.U.J.I.N	0	matched	133501
+P90	Tester	0	matched	240344
+P90	Data Flow	0	matched	240374
+P90	Ghoul	1	matched	1035002
+P90	Iron Will	1	matched	1093500
+P90	Z-50 F.U.J.I.N.	1	matched	1133501
+P90	Clash	1	matched	1220017
+P90	Data Flow	1	matched	1240374
+P90	Purple Mist	0	matched	200006
+P90	Unstoppable	0	matched	240145
+P90	Oracle	0	matched	240213
+P90	Foxfire	0	matched	240245
+P90	Horizon	0	matched	240308
+P90	Lotus Frieze	0	matched	240403
+P90	Purple Mist	1	matched	1200006
+P90	Unstoppable	1	matched	1240145
+P90	Oracle	1	matched	1240213
+P90	Foxfire	1	matched	1240245
+P90	Horizon	1	matched	1240308
+P90	Lotus Frieze	1	matched	1240403
+P90	Radiation	0	matched	35001
+P90	Cold Lead	0	matched	240088
+P90	Exit Strategy	0	matched	240362
+P90	Fissure	0	matched	35003
+P90	Pilot	0	matched	35004
+P90	Jungle	0	matched	43502
+MP5	Стандартный	0	default	
+MP5	Gorgon	0	matched	180010
+MP5	Contender	0	matched	240387
+MP5	Gorgon	1	matched	1180010
+MP5	Contender	1	matched	1240387
+MP5	Zone	0	matched	73612
+MP5	Blueprint	0	matched	240206
+MP5	Phantom Form	0	matched	240356
+MP5	Zone	1	matched	1073612
+MP5	Blueprint	1	matched	1240206
+MP5	Phantom Form	1	matched	1240356
+MP5	Reactor	0	matched	73611
+MP5	Water Gun	0	matched	240105
+MP5	Tiles	0	matched	240171
+MP5	Arcane Surge	0	matched	240262
+MP5	Reactor	1	matched	1073611
+MP5	Water Gun	1	matched	1240105
+MP5	Tiles	1	matched	1240171
+MP5	Arcane Surge	1	matched	1240262
+MP5	Project Z9	0	matched	73610
+MP5	Northern Fury	0	matched	93600
+MP5	4 Years	0	matched	103500
+MP5	Space Blaster	0	matched	200005
+MP5	Insanity	0	matched	240035
+MP5	Clouds	0	matched	240241
+MP5	Project Z9	1	matched	1073610
+MP5	Northern Fury	1	matched	1093600
+MP5	Space Blaster	1	matched	1200005
+MP5	Insanity	1	matched	1240035
+MP5	Clouds	1	matched	1240241
+MP5	Dusk	0	matched	170015
+MP5	Vector	0	matched	220002
+MP5	Silver-Plated	0	matched	240089
+MP5	Outrider	0	matched	240304
+MP5	Iron	0	matched	240180
+MAC10	Стандартный	0	default	
+MAC10	Ruby Shadow	0	matched	240115
+MAC10	Argo	0	matched	180008
+MAC10	Argo	1	matched	1180008
+MAC10	Constellations	0	matched	180009
+MAC10	Fatal Combo	0	unmatched	
+MAC10	Melt Away	0	matched	190004
+MAC10	Shogun Stripes	0	matched	220014
+MAC10	Constellations	1	matched	1180009
+MAC10	Fatal Combo	1	unmatched	
+MAC10	Melt Away	1	matched	1190004
+MAC10	Shogun Stripes	1	matched	1220014
+MAC10	Wild Rage	0	matched	230006
+MAC10	Arcane Surge	0	matched	240137
+MAC10	Tempest	0	matched	240247
+MAC10	Escape Plan	0	matched	240339
+MAC10	Unsealed	0	matched	240400
+MAC10	Wild Rage	1	matched	1230006
+MAC10	Arcane Surge	1	matched	1240137
+MAC10	Tempest	1	matched	1240247
+MAC10	Escape Plan	1	matched	1240339
+MAC10	Unsealed	1	matched	1240400
+MAC10	Purple Mist	0	matched	200008
+MAC10	Noxious	0	matched	220001
+MAC10	Arid	0	matched	240019
+MAC10	Corrode	0	matched	240071
+MAC10	Thermal	0	matched	240378
+MAC10	Purple Mist	1	matched	1200008
+MAC10	Noxious	1	matched	1220001
+MAC10	Arid	1	matched	1240019
+MAC10	Corrode	1	matched	1240071
+MAC10	Thermal	1	matched	1240378
+MAC10	Cardboard	0	matched	240302
+MAC10	Pixel Camouflage	0	matched	240179
+VAL	Стандартный	0	default	
+VAL	Gilded Gale	0	matched	240101
+VAL	Widow's Weave	0	matched	240139
+VAL	Orbit	0	matched	240218
+VAL	Phantom Pack	0	matched	240267
+VAL	Gilded Gale	1	matched	1240101
+VAL	Widow's Weave	1	matched	1240139
+VAL	Orbit	1	matched	1240218
+VAL	Phantom Pack	1	matched	1240267
+VAL	Oil Sheen	0	matched	240080
+VAL	Solstice	0	matched	240107
+VAL	Ronin	0	matched	240158
+VAL	Oil Sheen	1	matched	1240080
+VAL	Solstice	1	matched	1240107
+VAL	Ronin	1	matched	1240158
+VAL	Night City	0	unmatched	
+VAL	Iron Wolf	0	matched	240337
+VAL	Night City	1	unmatched	
+VAL	Iron Wolf	1	matched	1240337
+VAL	Forge	0	matched	240074
+VAL	Joker	0	matched	240094
+VAL	Rosa Mortal	0	matched	240256
+VAL	Vertex	0	matched	240306
+VAL	Forge	1	matched	1240074
+VAL	Joker	1	matched	1240094
+VAL	Rosa Mortal	1	matched	1240256
+VAL	Vertex	1	matched	1240306
+VAL	Krait	0	matched	240363
+M4A1	Стандартный	0	default	
+M4A1	Bubblegum	0	matched	124300
+M4A1	Year Of The Tiger	0	matched	154300
+M4A1	Paladin	0	matched	230004
+M4A1	Ferocity	0	matched	240082
+M4A1	Sparkling Gaze	0	matched	240159
+M4A1	Impact	0	matched	240210
+M4A1	PawPaw	0	matched	240277
+M4A1	Treasure Hunter	0	matched	240315
+M4A1	Jade Stone	0	matched	240330
+M4A1	Lincoln	0	matched	240345
+M4A1	Bubblegum	1	matched	1124300
+M4A1	Year Of The Tiger	1	matched	1154300
+M4A1	Paladin	1	matched	1230004
+M4A1	Ferocity	1	matched	1240082
+M4A1	Sparkling Gaze	1	matched	1240159
+M4A1	Impact	1	matched	1240210
+M4A1	PawPaw	1	matched	1240277
+M4A1	Treasure Hunter	1	matched	1240315
+M4A1	Jade Stone	1	matched	1240330
+M4A1	Lincoln	1	matched	1240345
+M4A1	K.I.N.G. v7.03	0	matched	134300
+M4A1	Immortal	0	unmatched	
+M4A1	Mermaid	0	matched	180018
+M4A1	Overdrive	0	matched	240193
+M4A1	Renegade	0	matched	240351
+M4A1	K.I.N.G. v7.03	1	matched	1134300
+M4A1	Immortal	1	unmatched	
+M4A1	Mermaid	1	matched	1180018
+M4A1	Overdrive	1	matched	1240193
+M4A1	Renegade	1	matched	1240351
+M4A1	Sour	0	matched	170009
+M4A1	Serpent	0	matched	240022
+M4A1	Tempest	0	matched	240242
+M4A1	Raider	0	matched	240411
+M4A1	Sour	1	matched	1170009
+M4A1	Serpent	1	matched	1240022
+M4A1	Tempest	1	matched	1240242
+M4A1	Raider	1	matched	1240411
+M4A1	Kitsune	0	matched	124301
+M4A1	Stainless	0	matched	240093
+M4A1	Pixel Flakes	0	matched	240285
+M4A1	Arid Camo	0	matched	240404
+M4A1	Kitsune	1	matched	1124301
+M4A1	Stainless	1	matched	1240093
+M4A1	Pixel Flakes	1	matched	1240285
+M4A1	Arid Camo	1	matched	1240404
+M4A1	Contour	0	matched	240361
+AKR	Стандартный	0	default	
+AKR	Treasure Hunter	0	matched	44002
+AKR	Dragon	0	matched	84402
+AKR	Tag King	0	matched	170001
+AKR	Mirage Menace	0	matched	240027
+AKR	Vermilion	0	matched	240162
+AKR	Genesis	0	matched	240197
+AKR	Orchid	0	matched	240233
+AKR	La Reina	0	matched	240278
+AKR	auos aper	0	unmatched	
+AKR	Mirage Menace	1	matched	1240027
+AKR	Vermilion	1	matched	1240162
+AKR	Genesis	1	matched	1240197
+AKR	Orchid	1	matched	1240233
+AKR	La Reina	1	matched	1240278
+AKR	Reis	1	matched	1240346
+AKR	Twilight	1	matched	1240350
+AKR	Jade Stone	1	matched	1240394
+AKR	Necromancer	0	matched	44005
+AKR	2 Years Red	0	matched	44007
+AKR	Fabric Storm	0	unmatched	
+AKR	Scylla	0	matched	180001
+AKR	Digital Burst	0	matched	200009
+AKR	Sketch	0	matched	240313
+AKR	Necromancer	1	matched	1044005
+AKR	Scylla	1	matched	1180001
+AKR	Digital Burst	1	matched	1200009
+AKR	Sketch	1	matched	1240313
+AKR	Sport	0	matched	44004
+AKR	Night Fury	0	unmatched	
+AKR	Steel Grip	0	matched	210004
+AKR	Icewing	0	matched	240051
+AKR	Arcane Surge	0	matched	240412
+AKR	Sport	1	matched	1044004
+AKR	Night Fury	1	unmatched	
+AKR	Icewing	1	matched	1240051
+AKR	Arcane Surge	1	matched	1240412
+AKR	Carbon	0	matched	44006
+AKR	Nano	0	matched	84403
+AKR	Evolution	0	matched	220011
+AKR	Arctic Camo	0	matched	240342
+AKR	Carbon	1	matched	1044006
+AKR	Nano	1	matched	1084403
+AKR	Evolution	1	matched	1220011
+AKR	Arctic Camo	1	matched	1240342
+AKR	Worm	0	matched	44401
+AKR	Scale	0	matched	124400
+AKR	Tiger	0	matched	44003
+AKR12	Стандартный	0	default	
+AKR12	Riot	0	matched	190001
+AKR12	Emberbird	0	matched	240127
+AKR12	Hanami	0	matched	240150
+AKR12	Speedrun	0	matched	240375
+AKR12	Contender	0	matched	240407
+AKR12	Riot	1	matched	1190001
+AKR12	Emberbird	1	matched	1240127
+AKR12	Hanami	1	matched	1240150
+AKR12	Speedrun	1	matched	1240375
+AKR12	Contender	1	matched	1240407
+AKR12	S1 AKR12 'Year of the Horse*	0	unmatched	
+AKR12	"S1 AKR12 'Year of the Horse"""	1	unmatched	
+AKR12	"S2 AKR12 ""Year of the Horse"""	0	unmatched	
+AKR12	S2 AKR12 Year of the Horset	1	unmatched	
+AKR12	"S3 AKR12 'Year of the Horse"""	0	unmatched	
+AKR12	"S3 AKR12 'Year of the Horse"""	1	unmatched	
+AKR12	Railgun	0	unmatched	
+AKR12	Geometric	0	matched	84400
+AKR12	4 Years	0	matched	104400
+AKR12	Ashbringer	0	matched	230001
+AKR12	Haunt	0	matched	240043
+AKR12	Mimicry	0	matched	240100
+AKR12	Kensei	0	matched	240250
+AKR12	Railgun	1	unmatched	
+AKR12	Geometric	1	matched	1084400
+AKR12	Ashbringer	1	matched	1230001
+AKR12	Haunt	1	matched	1240043
+AKR12	Mimicry	1	matched	1240100
+AKR12	Kensei	1	matched	1240250
+AKR12	Carbon	0	matched	84500
+AKR12	Steam Beast	0	unmatched	
+AKR12	Carving	0	matched	180016
+AKR12	Cold-hearted	0	matched	240140
+AKR12	Ice Storm	0	matched	240281
+AKR12	Night Vision	0	matched	240419
+AKR12	Carbon	1	matched	1084500
+AKR12	Steam Beast	1	unmatched	
+AKR12	Carving	1	matched	1180016
+AKR12	Ice Storm	1	matched	1240281
+AKR12	Night Vision	1	matched	1240419
+AKR12	Pixel Camouflage	0	matched	45002
+AKR12	Flow	0	matched	94400
+AKR12	Armored	0	matched	134500
+AKR12	Transistor	0	matched	134501
+AKR12	Shark	0	matched	240212
+AKR12	Pixel Camouflage	1	matched	1045002
+AKR12	Flow	1	matched	1094400
+AKR12	Armored	1	matched	1134500
+AKR12	Transistor	1	matched	1134501
+AKR12	Shark	1	matched	1240212
+AKR12	Mechanic	0	matched	45003
+AKR12	Aurora	0	matched	45004
+AKR12	Spring	0	matched	84501
+AKR12	Cold Core	0	matched	240368
+AKR12	Roar	0	matched	124500
+M4	Стандартный	0	default	
+M4	Samurai	0	matched	44603
+M4	Pixel Storm	0	unmatched	
+M4	Sunset	0	matched	200001
+M4	N-Kai	0	matched	240044
+M4	Dire Wolf	0	matched	240332
+M4	Wildstyle	0	matched	240383
+M4	Samurai	1	matched	1044603
+M4	Sunset	1	matched	1200001
+M4	plezi]	0	unmatched	
+M4	Night Wolf	0	unmatched	
+M4	Ironclad	0	matched	240124
+M4	Bastet	0	matched	240397
+M4	Lizard	1	matched	1044601
+M4	Necromancer	1	matched	1046002
+M4	Revival	1	matched	1084600
+M4	Night Wolf	1	unmatched	
+M4	Ironclad	1	matched	1240124
+M4	Bastet	1	matched	1240397
+M4	Predator	0	matched	46001
+M4	Grand Prix	0	matched	46007
+M4	R.O.N.I.N. mk56	0	matched	134600
+M4	Flock	0	matched	240091
+M4	Flex	0	matched	240204
+M4	Bullets and Roses	0	matched	240254
+M4	Retro Film	0	matched	240309
+M4	Grand Prix	1	matched	1046007
+M4	R.O.N.I.N. mk56	1	matched	1134600
+M4	Flock	1	matched	1240091
+M4	Flex	1	matched	1240204
+M4	Bullets and Roses	1	matched	1240254
+M4	Retro Film	1	matched	1240309
+M4	PRO	0	matched	46006
+M4	Demon	0	matched	124600
+M4	Minotaur	0	matched	180004
+M4	Furious Sharpshooter	0	matched	240141
+M4	Kachi	0	matched	240146
+M4	Catalyst	0	matched	240358
+M4	PRO	1	matched	1046006
+M4	Demon	1	matched	1124600
+M4	Minotaur	1	matched	1180004
+M4	Kachi	1	matched	1240146
+M4	Catalyst	1	matched	1240358
+M4	Powergame	0	matched	220008
+M4	Tiger	0	matched	46003
+M16	Стандартный	0	default	
+M16	Shogun Stripes	0	matched	220019
+M16	Sea Glint	0	matched	240108
+M16	Raiva	0	matched	240177
+M16	Contender	0	matched	240408
+M16	Shogun Stripes	1	matched	1220019
+M16	Sea Glint	1	matched	1240108
+M16	Raiva	1	matched	1240177
+M16	Contender	1	matched	1240408
+M16	Winged	0	matched	47002
+M16	Iron Will	0	matched	94700
+M16	4 Years	0	matched	104700
+M16	Triumphant	0	matched	134700
+M16	Muraena	0	matched	180019
+M16	Dust Devil	0	matched	240026
+M16	Naga	0	unmatched	
+M16	Winged	1	matched	1047002
+M16	Iron Will	1	matched	1094700
+M16	Triumphant	1	matched	1134700
+M16	Muraena	1	matched	1180019
+M16	Dust Devil	1	matched	1240026
+M16	Naga	1	unmatched	
+M16	Retro Arcade	0	matched	200007
+M16	Bigfoot	0	matched	240050
+M16	Wraithwood	0	matched	240136
+M16	Challenger	0	matched	240223
+M16	Accuracy	0	matched	240310
+M16	Retro Arcade	1	matched	1200007
+M16	Bigfoot	1	matched	1240050
+M16	Wraithwood	1	matched	1240136
+M16	Challenger	1	matched	1240223
+M16	Accuracy	1	matched	1240310
+M16	Needle	0	unmatched	
+M16	Sharpshooter	0	matched	210002
+M16	Mayhem	0	matched	240186
+M16	Cutting Edge	0	matched	240373
+M16	Needle	1	unmatched	
+M16	Mayhem	1	matched	1240186
+M16	Cutting Edge	1	matched	1240373
+M16	Camouflage	0	matched	47001
+M16	Facet	0	matched	47003
+M16	Bastion	0	matched	240299
+FAMAS	Стандартный	0	default	
+FAMAS	Fury	0	matched	48002
+FAMAS	Fury	1	matched	1048002
+FAMAS	Monster	0	matched	74800
+FAMAS	Christmas Symbol	0	matched	154800
+FAMAS	Feral	0	matched	240174
+FAMAS	Ritual	0	matched	240216
+FAMAS	Dragon	0	matched	240414
+FAMAS	Monster	1	matched	1074800
+FAMAS	Christmas Symbol	1	matched	1154800
+FAMAS	Feral	1	matched	1240174
+FAMAS	Ritual	1	matched	1240216
+FAMAS	Dragon	1	matched	1240414
+FAMAS	Beagle	0	matched	48001
+FAMAS	Autumn	0	matched	84800
+FAMAS	Anger	0	matched	124800
+FAMAS	Raider	0	matched	240259
+FAMAS	Spline	0	matched	240371
+FAMAS	Beagle	1	matched	1048001
+FAMAS	Autumn	1	matched	1084800
+FAMAS	Anger	1	matched	1124800
+FAMAS	Raider	1	matched	1240259
+FAMAS	Spline	1	matched	1240371
+FAMAS	Hull	0	matched	48003
+FAMAS	Handcraft	0	matched	190003
+FAMAS	Stellar Blitz	0	matched	240005
+FAMAS	Snow Storm	0	matched	240048
+FAMAS	Oxide	0	matched	240118
+FAMAS	Protocol	0	matched	240360
+FAMAS	Hull	1	matched	1048003
+FAMAS	Handcraft	1	matched	1190003
+FAMAS	Stellar Blitz	1	matched	1240005
+FAMAS	Snow Storm	1	matched	1240048
+FAMAS	Oxide	1	matched	1240118
+FAMAS	Protocol	1	matched	1240360
+FAMAS	Gunsmoke	0	matched	170006
+FAMAS	Battle Steel	0	matched	240085
+FN FAL	Стандартный	0	default	
+FN FAL	Leather	0	matched	44901
+FN FAL	Phoenix Risen	0	unmatched	
+FN FAL	Scratch V2	0	matched	240415
+FN FAL	Phoenix Risen	1	unmatched	
+FN FAL	Scratch V2	1	matched	1240415
+FN FAL	Scaleskitter	0	matched	240017
+FN FAL	Astral Rift	0	matched	240138
+FN FAL	Empyrean	0	matched	240280
+FN FAL	Dusk Tide	0	matched	240106
+FN FAL	Tactical	1	matched	1044903
+FN FAL	Christmas Symbol	1	matched	1154900
+FN FAL	Basilisk	1	matched	1180017
+FN FAL	Dusk Tide	1	matched	1240106
+FN FAL	Verglas	0	matched	240047
+FN FAL	Charred Wood	0	matched	240168
+FN FAL	PRO	0	matched	240188
+FN FAL	"""Splash"""	0	matched	240224
+FN FAL	Firewall	0	matched	240377
+FN FAL	Verglas	1	matched	1240047
+FN FAL	Charred Wood	1	matched	1240168
+FN FAL	PRO	1	matched	1240188
+FN FAL	Splash	1	matched	1240224
+FN FAL	Firewall	1	matched	1240377
+FN FAL	Suppressor	0	matched	240301
+FN FAL	Acid Carbon	0	matched	44902
+FN FAL	Aquamarine	0	unmatched	
+FN FAL	Red-Hot	0	matched	220006
+AWM	Стандартный	0	default	
+AWM	Sport V2	0	matched	51006
+AWM	Treasure Hunter	0	matched	85104
+AWM	Genesis	0	matched	51007
+AWM	2 Years Red	0	matched	51008
+AWM	BOOM	0	matched	125100
+AWM	Stickerbomb	0	matched	165100
+AWM	Nebula	0	matched	240013
+AWM	Hohei Taisho	0	matched	240102
+AWM	Spectral	0	matched	240126
+AWM	Ravage	0	matched	240219
+AWM	Moonstone	0	matched	240244
+AWM	Vampire	0	matched	240260
+AWM	Venom	0	matched	240349
+AWM	System Breach	0	matched	240384
+AWM	Genesis	1	matched	1051007
+AWM	BOOM	1	matched	1125100
+AWM	Hohei Taisho	1	matched	1240102
+AWM	Spectral	1	matched	1240126
+AWM	Ravage	1	matched	1240219
+AWM	Vampire	1	matched	1240260
+AWM	Venom	1	matched	1240349
+AWM	System Breach	1	matched	1240384
+AWM	Sport	0	matched	51001
+AWM	Gear	0	matched	51003
+AWM	Winter Sport	0	unmatched	
+AWM	Dragon	0	matched	85127
+AWM	Festal Wrap	0	matched	240053
+AWM	Jade Stone	0	matched	240328
+AWM	Gear	1	matched	1051003
+AWM	Winter Sport	1	unmatched	
+AWM	Dragon	1	matched	1085127
+AWM	Festal Wrap	1	matched	1240053
+AWM	Jade Stone	1	matched	1240328
+AWM	Poseidon	0	matched	180002
+AWM	Cold-blooded	0	matched	210003
+AWM	Kings	0	matched	220012
+AWM	Sylvan	0	matched	240190
+AWM	Poseidon	1	matched	1180002
+AWM	Kings	1	matched	1220012
+AWM	Sylvan	1	matched	1240190
+AWM	Phoenix	0	matched	51002
+AWM	Scratch	0	matched	51004
+AWM	Polar Night	0	matched	95100
+AWM	Xenoguard	0	matched	240006
+AWM	Eye of Horus	0	matched	240402
+AWM	Phoenix	1	matched	1051002
+AWM	Scratch	1	matched	1051004
+AWM	Polar Night	1	matched	1095100
+AWM	Xenoguard	1	matched	1240006
+AWM	Eye of Horus	1	matched	1240402
+AWM	Elevation	0	matched	125101
+AWM	Dark Camo	0	matched	240297
+M40	Стандартный	0	default	
+M40	Monster	0	matched	75205
+M40	Auric Bloom	0	matched	240279
+M40	Monster	1	matched	1075205
+M40	Auric Bloom	1	matched	1240279
+M40	Constellations	0	matched	180005
+M40	Northern Lights	0	matched	240149
+M40	Constellations	1	matched	1180005
+M40	Northern Lights	1	matched	1240149
+M40	Quake	0	matched	52001
+M40	Winter Track	0	unmatched	
+M40	Thief Of The Christmas	0	matched	155200
+M40	Venom Shade	0	matched	240040
+M40	Disguise	0	matched	240096
+M40	Skyfall	0	matched	240121
+M40	White Ash	0	matched	240248
+M40	Horus	0	matched	240398
+M40	Quake	1	matched	1052001
+M40	Winter Track	1	unmatched	
+M40	Thief Of The Christmas	1	matched	1155200
+M40	Venom Shade	1	matched	1240040
+M40	Disguise	1	matched	1240096
+M40	Skyfall	1	matched	1240121
+M40	White Ash	1	matched	1240248
+M40	Horus	1	matched	1240398
+M40	Beagle	0	matched	52003
+M40	Arctic	0	unmatched	
+M40	Stickerbomb	0	matched	165200
+M40	Grip	0	matched	170011
+M40	Wyvern	0	matched	230005
+M40	Daybreak	0	matched	240103
+M40	Asylum Walls	0	matched	240418
+M40	Beagle	1	matched	1052003
+M40	Arctic	1	unmatched	
+M40	Grip	1	matched	1170011
+M40	Wyvern	1	matched	1230005
+M40	Daybreak	1	matched	1240103
+M40	Asylum Walls	1	matched	1240418
+M40	PRO	0	matched	52002
+M40	Cursed Fire	0	matched	125200
+M40	Impale	0	matched	220003
+M40	Smolder	0	matched	240178
+M110	Стандартный	0	default	
+M110	Celestial Beast	0	matched	145300
+M110	Celestial Beast	1	matched	1145300
+M110	Year Of The Tiger	0	matched	155300
+M110	Harbinger	0	matched	240023
+M110	Top Secret	0	matched	240336
+M110	Year Of The Tiger	1	matched	1155300
+M110	Harbinger	1	matched	1240023
+M110	Top Secret	1	matched	1240336
+M110	Flow	0	matched	95300
+M110	Stickerbomb	0	matched	165300
+M110	Themis	0	matched	180007
+M110	Grid	0	matched	240170
+M110	Flow	1	matched	1095300
+M110	Themis	1	matched	1180007
+M110	Grid	1	matched	1240170
+M110	Cyber	0	matched	45301
+M110	Transition	0	matched	85300
+M110	Z-07 M.A.R.K.S.M.A.N.	0	matched	135300
+M110	Reach Keeper	0	matched	240073
+M110	Dark Pact	0	matched	240134
+M110	Centipede	0	matched	240265
+M110	Cyber	1	matched	1045301
+M110	Transition	1	matched	1085300
+M110	Z-07 M.A.R.K.S.M.A.N.	1	matched	1135300
+M110	Reach Keeper	1	matched	1240073
+M110	Dark Pact	1	matched	1240134
+M110	Centipede	1	matched	1240265
+M110	Pursuit	0	matched	170013
+M110	Tech Shard	0	matched	220004
+Mallard	Стандартный	0	default	
+Mallard	PRO Gold	0	matched	240276
+Mallard	Phantom Pack	0	matched	240252
+Mallard	Phantom Pack	1	matched	1240252
+Mallard	Ascend	0	matched	240236
+Mallard	Snake Scales	0	matched	240314
+Mallard	Ascend	1	matched	1240236
+Mallard	Snake Scales	1	matched	1240314
+Mallard	S1 Mallard Ink Washi	0	unmatched	
+Mallard	Ạạusem yul„ plejew zs	1	unmatched	
+Mallard	ISAM PI!M	0	unmatched	
+Mallard	Wild West	1	matched	1240282
+Mallard	Falling Leaves	0	matched	240243
+Mallard	Polar Bear	0	matched	240341
+Mallard	Infection	0	matched	240409
+Mallard	Falling Leaves	1	matched	1240243
+Mallard	Polar Bear	1	matched	1240341
+Mallard	Infection	1	matched	1240409
+Mallard	Paint Scrawl	0	matched	240303
+Mallard	Frontline	0	matched	240366
+SM1014	Стандартный	0	default	
+SM1014	Freezing Gasp	0	matched	240055
+SM1014	Freezing Gasp	1	matched	1240055
+SM1014	Necromancer	0	matched	62003
+SM1014	Fatal Combo	0	unmatched	
+SM1014	Penguin Patrol	0	matched	240288
+SM1014	Necromancer	1	matched	1062003
+SM1014	Fatal Combo	1	unmatched	
+SM1014	Penguin Patrol	1	matched	1240288
+SM1014	Serpent	0	matched	240021
+SM1014	Piranha	0	matched	240215
+SM1014	Signal Loss	0	matched	240354
+SM1014	Serpent	1	matched	1240021
+SM1014	Piranha	1	matched	1240215
+SM1014	Signal Loss	1	matched	1240354
+SM1014	Pathfinder	0	matched	62002
+SM1014	Arctic	0	unmatched	
+SM1014	Wave	0	unmatched	
+SM1014	Triton	0	matched	240104
+SM1014	Wasp	0	matched	240189
+SM1014	Falling Leaves	0	matched	240246
+SM1014	Cyberline	0	matched	240370
+SM1014	Pathfinder	1	matched	1062002
+SM1014	Arctic	1	unmatched	
+SM1014	Wave	1	unmatched	
+SM1014	Triton	1	matched	1240104
+SM1014	Wasp	1	matched	1240189
+SM1014	Falling Leaves	1	matched	1240246
+SM1014	Cyberline	1	matched	1240370
+SM1014	Facet	0	matched	62001
+SM1014	Quake	0	matched	62005
+SM1014	Tropic	0	matched	126201
+SM1014	Blaster	0	matched	45302
+SM1014	Northern Camouflage	0	matched	62004
+SM1014	Branches	0	matched	62006
+SM1014	Bolt	0	matched	170014
+FabM	Стандартный	0	default	
+FabM	BOOM	0	matched	170005
+FabM	BOOM	1	matched	1170005
+FabM	Cranium	0	matched	240002
+FabM	Gangster	0	matched	240125
+FabM	Wildstyle	0	matched	240382
+FabM	Cranium	1	matched	1240002
+FabM	Gangster	1	matched	1240125
+FabM	Wildstyle	1	matched	1240382
+FabM	Parrot	0	matched	86318
+FabM	Tindalos	0	matched	240038
+FabM	Undertow	0	matched	240239
+FabM	Jailer	0	matched	240420
+FabM	Parrot	1	matched	1086318
+FabM	Tindalos	1	matched	1240038
+FabM	Undertow	1	matched	1240239
+FabM	Jailer	1	matched	1240420
+FabM	Reactor	0	matched	76218
+FabM	Flight	0	matched	86300
+FabM	Death Herald	0	matched	146300
+FabM	Thief Of The Christmas	0	matched	156300
+FabM	Hercules	0	matched	180003
+FabM	Streak	0	matched	240203
+FabM	Fiend	0	matched	240266
+FabM	Reactor	1	matched	1076218
+FabM	Flight	1	matched	1086300
+FabM	Death Herald	1	matched	1146300
+FabM	Thief Of The Christmas	1	matched	1156300
+FabM	Hercules	1	matched	1180003
+FabM	Streak	1	matched	1240203
+FabM	Fiend	1	matched	1240266
+FabM	"S1 FabM ""Cloud Lily"""	0	unmatched	
+FabM	"S1 FabM ""Cloud Lily"""	1	unmatched	
+FabM	"S2 FabMiCloud Lily"""	0	unmatched	
+FabM	"S2 FabMiCloud Lily"""	1	unmatched	
+FabM	"S3 FabMiCloud Lily"""	0	unmatched	
+FabM	"S3 FabM ""Cloud Lily*"	1	unmatched	
+FabM	Mayhem	0	matched	240182
+FabM	Waste	0	unmatched	
+FabM	Cursed Fire	0	matched	126300
+FabM	Vein	0	matched	240083
+M60	Стандартный	0	default	
+M60	Mecha	0	matched	136400
+M60	Crazy Clown	0	matched	240422
+M60	Mecha	1	matched	1136400
+M60	Crazy Clown	1	matched	1240422
+M60	Grunge	0	matched	126400
+M60	Anubis	0	matched	240395
+M60	Grunge	1	matched	1126400
+M60	Anubis	1	matched	1240395
+M60	Steam Beast	0	matched	126401
+M60	Y-20 R.A.I.J.I.N.	0	matched	136401
+M60	Spaceware	0	matched	240003
+M60	Fatal	0	matched	240077
+M60	Flex	0	matched	240205
+M60	Horror	0	matched	240258
+M60	Steam Beast	1	matched	1126401
+M60	Y-20 R.A.I.J.I.N.	1	matched	1136401
+M60	Spaceware	1	matched	1240003
+M60	Fatal	1	matched	1240077
+M60	Flex	1	matched	1240205
+M60	Horror	1	matched	1240258
+M60	Demonic Fog	0	matched	146400
+M60	Ares	0	matched	180006
+M60	Quantum	0	matched	240036
+M60	Warp	0	matched	240169
+M60	Demonic Fog	1	matched	1146400
+M60	Ares	1	matched	1180006
+M60	Quantum	1	matched	1240036
+M60	Warp	1	matched	1240169
+M60	Copper	0	matched	240185
+M60	Turret	0	matched	170012
+M60	Shale	0	matched	240365
+SPAS	Стандартный	0	default	
+SPAS	Glide	0	matched	240176
+SPAS	Glide	1	matched	1240176
+SPAS	Octopus	0	matched	180021
+SPAS	Taint	0	matched	220018
+SPAS	Dangerous	0	matched	240078
+SPAS	Octopus	1	matched	1180021
+SPAS	Taint	1	matched	1220018
+SPAS	Dangerous	1	matched	1240078
+SPAS	Zeus	0	matched	180012
+SPAS	Raider	0	matched	190006
+SPAS	Vibe	0	matched	200003
+SPAS	Tensai	0	matched	240157
+SPAS	Zeus	1	matched	1180012
+SPAS	Raider	1	matched	1190006
+SPAS	Vibe	1	matched	1200003
+SPAS	Tensai	1	matched	1240157
+SPAS	Griffin	0	matched	180011
+SPAS	Unicorn	0	matched	230008
+SPAS	Eternal Flow	0	matched	240257
+SPAS	Waypoint	0	matched	240340
+SPAS	Hammer	0	matched	240359
+SPAS	Kheper	0	matched	240401
+SPAS	Griffin	1	matched	1180011
+SPAS	Unicorn	1	matched	1230008
+SPAS	Eternal Flow	1	matched	1240257
+SPAS	Waypoint	1	matched	1240340
+SPAS	Hammer	1	matched	1240359
+SPAS	Kheper	1	matched	1240401
+SPAS	Vesper Haze	0	matched	220005
+SPAS	Umbra	0	matched	240300
+Knife	Стандартный	0	default	
+Knife	Karambit • Gold	0	matched	72003
+Knife	Dual Daggers • Harmony	0	unmatched	
+Knife	Sting • Mimicry	0	unmatched	
+Knife	Butterfly • Twilight	0	matched	240369
+Knife	Butterfly • Legacy	0	unmatched	
+Knife	Butterfly • Dragon Glass	0	matched	47503
+Knife	Butterfly • Black Widow	0	unmatched	
+Knife	Butterfly • Starfall	0	matched	47505
+Knife	Butterfly Fire Storm	0	unmatched	
+Knife	Flip • Dragon Glass	0	unmatched	
+Knife	Flip • Arctic	0	unmatched	
+Knife	Flip • Stone Cold	0	unmatched	
+Knife	Flip • Vortex	0	unmatched	
+Knife	Flip • Frozen	0	unmatched	
+Knife	M9 Bayonet • Blue Blood	0	matched	71001
+Knife	M9 Bayonet • Ancient	0	matched	71002
+Knife	M9 Bayonet • Scratch	0	matched	71003
+Knife	M9 Bayonet • Universe	0	matched	71004
+Knife	M9 Bayonet • Dragon Glass	0	unmatched	
+Knife	Karambit • Claw	0	matched	72002
+Knife	Karambit • Dragon Glass	0	unmatched	
+Knife	Karambit • Scratch	0	matched	72006
+Knife	Karambit • Universe	0	matched	72007
+Knife	jKommando • Ancient	0	matched	73002
+Knife	jKommando • Reaper	0	matched	73003
+Knife	jKommando • Floral	0	matched	73004
+Knife	jKommando • Luxury	0	matched	73006
+Knife	Kunai • Bone	0	matched	77813
+Knife	Kunai • Luxury	0	matched	77814
+Knife	Kunai • Poison	0	matched	77815
+Knife	Kunai • Radiation	0	matched	77816
+Knife	Kunai • Reaper	0	matched	77817
+Knife	Scorpion • Veil	0	unmatched	
+Knife	Scorpion • Sea Eye	0	unmatched	
+Knife	Scorpion • Scratch	0	matched	87921
+Knife	Scorpion • Starfall	0	unmatched	
+Knife	M9 Bayonet • Frozen	0	unmatched	
+Knife	Karambit • Cold Flame	0	unmatched	
+Knife	Karambit • Frozen	0	unmatched	
+Knife	Karambit • Snow Camo	0	unmatched	
+Knife	jKommando • Frozen	0	matched	97300
+Knife	Butterfly • Cold Flame	0	unmatched	
+Knife	Flip • Snow Camo	0	unmatched	
+Knife	Kunai • Cold Flame	0	unmatched	
+Knife	Kunai • Snow Camo	0	unmatched	
+Knife	Scorpion • Cold Flame	0	unmatched	
+Knife	Tanto • Dojo	0	unmatched	
+Knife	Tanto • Yakuza	0	unmatched	
+Knife	Tanto • Malachite	0	unmatched	
+Knife	Tanto • Pearl Abyss	0	unmatched	
+Knife	Tanto • Transistor	0	unmatched	
+Knife	Tanto • Flow	0	unmatched	
+Knife	Tanto • Restless	0	unmatched	
+Knife	M9 Bayonet • Kumo	0	unmatched	
+Knife	Karambit • Year Of The Tiger	0	unmatched	
+Knife	jKommando • Augustite	0	matched	157300
+Knife	Butterfly • Kumo	0	unmatched	
+Knife	Flip • Holiday Frost	0	unmatched	
+Knife	Kunai • Augustite	0	unmatched	
+Knife	Scorpion • Holiday Frost	0	unmatched	
+Knife	Tanto • Year Of The Tiger	0	unmatched	
+Knife	Dual Daggers • Acid	0	unmatched	
+Knife	Dual Daggers • Demonic Steel	0	unmatched	
+Knife	Dual Daggers • Grunge	0	unmatched	
+Knife	Dual Daggers • Molten	0	unmatched	
+Knife	Kukri • Ares	0	matched	180022
+Knife	Kukri • Prophet	0	unmatched	
+Knife	Kukri • Gold Trim	0	unmatched	
+Knife	Kukri • Antique Silver	0	unmatched	
+Knife	Kukri • Constellations	0	unmatched	
+Knife	Kukri • Divine Power	0	unmatched	
+Knife	Dual Daggers • Jaws	0	unmatched	
+Knife	Karambit • Purple Camo	0	unmatched	
+Knife	M9 Bayonet • Digital Burst	0	unmatched	
+Knife	Kukri • Digital Burst	0	unmatched	
+Knife	Kunai • Prism	0	unmatched	
+Knife	jKommando • Prism	0	matched	200015
+Knife	Tanto • Retro Arcade	0	unmatched	
+Knife	Dual Daggers • Retro Arcade	0	unmatched	
+Knife	Stiletto • Soul Devourer	0	unmatched	
+Knife	Stiletto • Viper	0	unmatched	
+Knife	Stiletto • Tie Dye	0	unmatched	
+Knife	Stiletto • Damascus	0	unmatched	
+Knife	Butterfly • Glitch	0	unmatched	
+Knife	Kunai • Glitch	0	unmatched	
+Knife	Tanto • Glitch	0	unmatched	
+Knife	Scorpion • Magnalium	0	unmatched	
+Knife	Flip • Magnalium	0	unmatched	
+Knife	Stiletto • Flux	0	unmatched	
+Knife	Karambit • Nebula	0	unmatched	
+Knife	Fang • Flare	0	unmatched	
+Knife	Fang • Serpent	0	unmatched	
+Knife	Fang • Obsidian	0	unmatched	
+Knife	Fang • Relic	0	unmatched	
+Knife	Fang • Aureate	0	unmatched	
+Knife	Fang • Damascus	0	unmatched	
+Knife	Fang • Haunt	0	unmatched	
+Knife	jKommando • Blight	0	unmatched	
+Knife	Fang • Saphira	0	unmatched	
+Knife	Butterfly • Saphira	0	unmatched	
+Knife	Dual Daggers • Frost Nova	0	unmatched	
+Knife	Tanto • Frost Nova	0	unmatched	
+Knife	Stiletto • Dark Shiver	0	unmatched	
+Knife	M9 Bayonet • Dark Shiver	0	unmatched	
+Knife	Sting • Meld	0	unmatched	
+Knife	Sting • Corrode	0	unmatched	
+Knife	Sting Fleck	0	unmatched	
+Knife	Sting • Shroud	0	unmatched	
+Knife	Sting • Oil Sheen	0	unmatched	
+Knife	Sting • Temper Shades	0	unmatched	
+Knife	Dual Daggers • Tiki	0	unmatched	
+Knife	Kukri • Sea Glint	0	unmatched	
+Knife	Karambit • Pelagia	0	unmatched	
+Knife	Scorpion • Ahau	0	unmatched	
+Knife	Sting • Pelagia	0	unmatched	
+Knife	Tanto • Solstice	0	unmatched	
+Knife	Kukri • Decay	0	unmatched	
+Knife	Dual Daggers • Contagion	0	unmatched	
+Knife	Butterfly • Ripple	0	unmatched	
+Knife	Karambit • Widow's Weave	0	unmatched	
+Knife	jKommando • Plasma	0	matched	240132
+Knife	Sting • Arcane Surge	0	unmatched	
+Knife	Tanto • Hanami	0	unmatched	
+Knife	Scorpion • Neko Joy	0	unmatched	
+Knife	Stiletto • Voidroot	0	unmatched	
+Knife	M9 Bayonet • Amber Koi	0	unmatched	
+Knife	Fang • Wavesong	0	unmatched	
+Knife	Kunai • Wavesong	0	unmatched	
+Knife	Karambit • Vermilion	0	unmatched	
+Knife	Mantis • Eclipse	0	unmatched	
+Knife	Mantis • Citrine	0	unmatched	
+Knife	Mantis • Nest	0	unmatched	
+Knife	Mantis • Genesis	0	unmatched	
+Knife	Mantis • Impact	0	unmatched	
+Knife	Butterfly • Gambit	0	matched	240225
+Knife	Tanto • Celestial Tiger	0	unmatched	
+Knife	Kukri • Cascade	0	unmatched	
+Knife	M9 Bayonet • Moonstone	0	unmatched	
+Knife	Mantis • Yokai	0	unmatched	
+Knife	Stiletto • Ascend	0	unmatched	
+Knife	Kunai • Diffusion	0	unmatched	
+Knife	Tanto • Blossom	0	unmatched	
+Knife	Butterfly • Arcane Surge	0	matched	240269
+Knife	Dual Daggers • Flor de Muertos	0	unmatched	
+Knife	jKommando • Engraving	0	unmatched	
+Knife	Mantis • Poison	0	unmatched	
+Knife	M9 Bayonet • Poison	0	matched	240295
+Knife	M9 Bayonet • Twilight	0	matched	240296
+Knife	Mantis • Glacier	0	matched	240317
+Knife	Kunai • Fire Horse	0	matched	240318
+Knife	Butterfly • Wild West	0	matched	240319
+Knife	Kukri • Pixel Glass	0	matched	240320
+Knife	Fang • Ice Storm	0	matched	240321
+Knife	Stiletto • Empyrean	0	matched	240322
+Knife	Butterfly • Jade Stone	0	matched	240331
+Knife	M9 Bayonet • Lincoln	0	matched	240347
+Knife	Karambit • Reis	0	matched	240348
+Knife	Mantis • Wildstyle	0	unmatched	
+Knife	Sting • Contender	0	unmatched	
+Knife	Karambit • Jade Stone	0	matched	240390
+Knife	Kukri • Winged Sun	0	matched	240391
+Knife	Scorpion • Golden Glyph	0	matched	240392
+Knife	Fang • Lapis Lazuli	0	matched	240393
+Knife	M9 Bayonet • Treasure Hunter	0	matched	240405
+Knife	Mantis • Scratch V2	0	unmatched	
+Knife	Kunai • Dragon	0	unmatched	
+Knife	Tanto • Red Glass	0	unmatched	
+Knife	Sting • Cobweb	0	unmatched	
+Knife	Stiletto • Indigo	0	unmatched	
+Knife	Flip • Crimson Mist	0	unmatched	
+Knife	jKommando • Mutation	0	matched	240428
+Knife	"S1 Mantis ""Ink Wash"""	0	matched	10240327
+Knife	"S2 Mantis ""Ink Wash"""	0	matched	20240327
+Knife	"S3 Mantis ""Ink Wash"""	0	matched	30240327
+Smoke	Стандартный	0	default	
+Smoke	Kiri	0	matched	240160
+Flash	Стандартный	0	default	
+Flash	Solar	0	matched	240144
+Molotov	Стандартный	0	default	
+Molotov	Drive	0	matched	240208
+Molotov	Scratch	0	matched	240430
+Thermite	Стандартный	0	default	
+Thermite	Scorched Earth	0	matched	240268
+Thermite	Dragon	0	matched	240429
+Перчатки	Стандартный	0	default	
+Перчатки	Phoenix Risen	0	unmatched	
+Перчатки	Autumn	0	unmatched	
+Перчатки	Geometric	0	unmatched	
+Перчатки	Retro Wave	0	unmatched	
+Перчатки	Living Flame	0	unmatched	
+Перчатки	Neuro	0	unmatched	
+Перчатки	Burning Fists	0	unmatched	
+Перчатки	Punk	0	unmatched	
+Перчатки	Handcraft	0	matched	3014
+Перчатки	Raider	0	matched	3015
+Перчатки	Thug	0	matched	3016
+Перчатки	Templar	0	unmatched	
+Перчатки	X-Ray	0	unmatched	
+Перчатки	Оnyx	0	unmatched	
+Перчатки	Tan Hide	0	unmatched	
+Перчатки	Dragon Scale	0	unmatched	
+Перчатки	Royal Rose	0	unmatched	
+Перчатки	Flux	0	matched	3023
+Перчатки	Shatter	0	matched	3024
+Перчатки	Haunt	0	matched	3025
+Перчатки	Plague	0	matched	3026
+Перчатки	Mortal Veil	0	unmatched	
+Перчатки	Immolation	0	matched	3028
+Перчатки	Stream	0	matched	3030
+Перчатки	Artificer	0	matched	3031
+Перчатки	Dragon Glass	0	matched	3032
+Перчатки	Mimicry	0	matched	3033
+Перчатки	Rebellion	0	matched	3034
+Перчатки	Utility	0	matched	3035
+Перчатки	Ironclad	0	matched	3036
+Перчатки	Spectral	0	matched	3037
+Перчатки	Gangster	0	matched	3038
+Перчатки	Polymer	0	matched	3039
+Перчатки	Hanami	0	matched	3040
+Перчатки	Feral	0	matched	3041
+Перчатки	Marble	0	matched	3042
+Перчатки	Slash	0	matched	3043
+Перчатки	Frond	0	matched	3044
+Перчатки	Spray	0	matched	3045
+Перчатки	Flicker	0	matched	3046
+Перчатки	Impulse	0	matched	3047
+Перчатки	Ravage	0	matched	3048
+Перчатки	Dread	0	matched	3049
+Перчатки	Ritual	0	matched	3050
+Перчатки	White Camo	0	unmatched	
+Перчатки	Gambit	0	matched	3052
+Перчатки	Tessera	0	matched	3053
+Перчатки	Skeletal Hand	0	matched	3054
+Перчатки	Firm Grip	0	matched	3055
+Перчатки	Ice Storm	0	matched	3056
+Перчатки	Iron Wolf	0	matched	3057
+Перчатки	Arctic Camo	0	matched	3058
+Перчатки	Razorwire	0	matched	3059
+Перчатки	Jade Stone	0	matched	3060
+Перчатки	Lincoln	0	matched	3061
+Перчатки	Reis	0	matched	3062
+Перчатки	Overheat	0	matched	3063
+Перчатки	Safe Mode	0	matched	3064
+Перчатки	Static	0	matched	3065
+Перчатки	Pink Noise	0	matched	3066
+Перчатки	Phase Shift	0	matched	3067
+Перчатки	Blackout	0	matched	3068
+Перчатки	Wildstyle	0	matched	3069
+Перчатки	Scratch V2	0	matched	3070

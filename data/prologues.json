@@ -1,0 +1,9 @@
+{
+ "kHookLocalPlayer": "ff0302d1ef3b016ded33026deb2b036d",
+ "kHookRemotePlayer": "ff4301d1e81300fdfe5703a9f44f04a9",
+ "kCamera_get_main": "fe0f1ef8f44f01a9b34003d068a27039",
+ "kCamera_WorldToScreenPoint_Injected": "fe5fbda9f65701a9f44f02a9d74003d0",
+ "kScreen_get_width": "fe4fbfa933e702b0601e44f9a00000b5",
+ "kScreen_get_height": "fe4fbfa9d3e602b0602640f9a00000b5",
+ "kTransform_get_position_Injected": "fe57bea9f44f01a9752a0390f30301aa"
+}

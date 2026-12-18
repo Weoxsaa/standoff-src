@@ -1,0 +1,15 @@
+# Copy to /data/local/tmp/espfull.cfg on the device. One key=value per line; colours are r,g,b,a in 0..1.
+# Values are clamped to the schema ranges measured in the payload (src/esp/visuals_config.gen.h, kVisualsMeta).
+visuals.enabled=1
+visuals.box=1
+visuals.box_style=4            # 4 = 3D box (needs the 3D box corners, built when the head is known)
+visuals.box_thickness=1.5
+visuals.enemy_box_visible_color=1.0,0.2,0.2,1.0
+visuals.enemy_box_hidden_color=1.0,0.8,0.2,1.0
+visuals.snaplines=1
+visuals.snapline_origin=0
+visuals.offscreen_arrows=1
+visuals.distance=1
+visuals.hit_tracer=1
+visuals.hit_tracer_targets=7
+visuals.bomb_status=1
